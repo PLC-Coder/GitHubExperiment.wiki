@@ -1,1 +1,1 @@
-![GitHub](https://cdn.tutsplus.com/net/uploads/2013/08/github-collab-retina-preview.gif)
+![GitHub](https://metaclass.org/wp-content/uploads/2019/04/github-collab-retina-preview.gif)
