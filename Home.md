@@ -13,6 +13,10 @@ To learn all of the tabs from the repository home page.  Such as Code, Issues, P
 
 [ReadMe](https://github.com/PLC-Coder/GitHubExperiment/blob/master/README.md)
 
+## Links to C# Coding
+[Getting Started with C# - Microsoft](https://docs.microsoft.com/en-us/dotnet/csharp/)
+
+[C# Tutorial - W3Schools](https://www.w3schools.com/cs/)
 
 
 
